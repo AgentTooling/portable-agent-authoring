@@ -4,7 +4,7 @@ Verified against current official documentation on 2026-11-08.
 
 This guide covers repositories whose product *is* agent tooling: skills,
 rules, and conventions that other people install into their own harnesses.
-[DOX](https://github.com/jpbaking/dox) is a reference example. It applies the
+[DOX](https://github.com/AgentTooling/dox) is a reference example. It applies the
 [universal authoring guide](universal-agent-authoring.md) to distribution and
 covers the same harnesses: `agy`, Codex, Claude Code, Gemini CLI, Cline, and
 OpenCode.

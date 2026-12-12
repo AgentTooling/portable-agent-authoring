@@ -95,7 +95,7 @@ Paste this prompt into any of the six harnesses:
 ```text
 Install Portable Agent Authoring. Using git with my existing credentials (do
 not download raw files or archives), clone
-https://github.com/jpbaking/portable-agent-authoring at tag v1.0.1 with
+https://github.com/AgentTooling/portable-agent-authoring at tag v1.0.1 with
 --depth 1 and git's terminal prompt disabled (GIT_TERMINAL_PROMPT=0) into a
 new temporary directory outside any project; a "not a commit" warning about
 the tag is normal. If the clone fails for lack of credentials, stop and tell

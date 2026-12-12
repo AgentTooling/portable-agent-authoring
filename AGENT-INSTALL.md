@@ -9,8 +9,8 @@ Portable Agent Authoring is a **user-global** toolkit. It installs once per
 user, per machine, into each selected harness's global discovery paths. This
 install never writes to a project, including its `.gitignore`.
 
-Source remote: `https://github.com/jpbaking/portable-agent-authoring`
-(SSH: `git@github.com:jpbaking/portable-agent-authoring.git`). If the user
+Source remote: `https://github.com/AgentTooling/portable-agent-authoring`
+(SSH: `git@github.com:AgentTooling/portable-agent-authoring.git`). If the user
 named a fork, mirror, enterprise host, SSH remote, or tag, substitute it
 everywhere below. Without a tag, the default branch is installed as it is at
 clone time.
