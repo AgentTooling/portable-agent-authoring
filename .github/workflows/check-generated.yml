@@ -8,6 +8,11 @@ on:
 permissions:
   contents: read
 
+# A newer push cancels the run it makes outdated.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   check:
     runs-on: ubuntu-latest
